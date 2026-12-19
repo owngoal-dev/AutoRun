@@ -32,3 +32,20 @@ For devices without TrollStore.
 - Sign it with your own developer certificate. The provisioning profile must include a valid App Group.
 - Autostart: the widget on iOS 16, 17 and 18; VoIP as well on iOS 26 and 27.
 - Sandbox access is based on [worse_query](https://github.com/forcequitOS/worse_query) and [hotd0g](https://github.com/lostfnm/hotd0g).
+
+## Credits
+
+AutoRun:
+
+- [TrollStore](https://github.com/opa334/TrollStore) by Lars Fröder ([@opa334](https://github.com/opa334)): installation and privileged helpers
+- [RebootTools](https://github.com/DevelopCubeLab/RebootTools) by [@DevelopCubeLab](https://github.com/DevelopCubeLab): device and userspace restart (Apache 2.0)
+
+AutoRun Lite:
+
+- [hotd0g](https://github.com/lostfnm/hotd0g) by lost ([@lostfnm](https://github.com/lostfnm)): sandbox access technique
+- [worse_query](https://github.com/forcequitOS/worse_query) by Taj ([@forcequitOS](https://github.com/forcequitOS)): sandbox access technique
+- [Facet](https://github.com/huami1314/Facet) by huami ([@huami1314](https://github.com/huami1314)): sandbox access reference
+
+Both:
+
+- [SDWebImage](https://github.com/SDWebImage/SDWebImage) by the SDWebImage team: App Store icons (MIT)
