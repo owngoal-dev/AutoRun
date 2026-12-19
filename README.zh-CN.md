@@ -40,6 +40,10 @@ AutoRun Lite 是 AutoRun 面向没有巨魔的设备的免费版本。
 | 重启设备、重启用户空间 | ✓ | – |
 | 管理 Hotspot Helper | ✓ | – |
 
+### 重签
+
+建议使用 [LCSign](https://sign.lc/install) 重签 AutoRun Lite。
+
 ## 隐私
 
 见[隐私政策](PRIVACY.zh-CN.md)。
