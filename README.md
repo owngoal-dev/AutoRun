@@ -26,11 +26,19 @@ If your iPhone has a passcode, unlock it after restarting. AutoRun can’t enter
 
 ## AutoRun Lite
 
-For devices without TrollStore.
+AutoRun Lite is a free edition of AutoRun for devices without TrollStore.
 
-- iOS 16.4 to 27.x
-- Sign it with your own developer certificate. The provisioning profile must include a valid App Group.
-- Autostart: the widget on iOS 16, 17 and 18; VoIP as well on iOS 26 and 27.
+|  | AutoRun | AutoRun Lite |
+| --- | --- | --- |
+| Price | Paid, on Havoc | Free |
+| iOS | 14.0 to 17.0 | 16.4 to 27.x |
+| Install | TrollStore | Sign it with your own developer certificate. The provisioning profile must include a valid App Group. |
+| Autostart | VoIP, Hotspot Helper and the widget | iOS 16, 17 and 18: the widget<br>iOS 26 and 27: the widget and VoIP |
+| Startup items | Open apps and URLs, run shortcuts, pause | Same |
+| Keep Alive | ✓ | ✓ |
+| Auto Jailbreak | ✓ | ✓ |
+| Restart Device and Restart Userspace | ✓ | – |
+| Manage Hotspot Helper | ✓ | – |
 
 ## Credits
 
