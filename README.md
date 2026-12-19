@@ -60,6 +60,7 @@ AutoRun Lite:
 - [hotd0g](https://github.com/lostfnm/hotd0g) by lost ([@lostfnm](https://github.com/lostfnm)): sandbox access technique
 - [worse_query](https://github.com/forcequitOS/worse_query) by Taj ([@forcequitOS](https://github.com/forcequitOS)): sandbox access technique
 - [Facet](https://github.com/huami1314/Facet) by huami ([@huami1314](https://github.com/huami1314)): sandbox access reference
+- [WQFiles](https://github.com/kolbicz/WQFiles) by Christoph Kolbicz ([@kolbicz](https://github.com/kolbicz)): sandbox access and LaunchServices reference
 - [SDWebImage](https://github.com/SDWebImage/SDWebImage) by the SDWebImage team: App Store icons (MIT)
 
-hotd0g, worse_query and Facet are licensed under GPLv3. AutoRun Lite doesn’t use their code: it reimplements their techniques in a clean-room rewrite, so it isn’t open source.
+hotd0g, worse_query, Facet and WQFiles are licensed under GPLv3. AutoRun Lite doesn’t use their code: it reimplements their techniques in a clean-room rewrite, so it isn’t open source.
