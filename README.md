@@ -40,6 +40,8 @@ AutoRun Lite is a free edition of AutoRun for devices without TrollStore.
 | Restart Device and Restart Userspace | ✓ | – |
 | Manage Hotspot Helper | ✓ | – |
 
+hotd0g, worse_query and Facet are licensed under GPLv3. AutoRun Lite doesn’t use their code: it reimplements their techniques in a clean-room rewrite, so it isn’t open source.
+
 ## Privacy
 
 See the [Privacy Policy](PRIVACY.md).
