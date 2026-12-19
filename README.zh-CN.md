@@ -40,6 +40,10 @@ AutoRun Lite 是 AutoRun 面向没有巨魔的设备的免费版本。
 | 重启设备、重启用户空间 | ✓ | – |
 | 管理 Hotspot Helper | ✓ | – |
 
+## 隐私
+
+见[隐私政策](PRIVACY.zh-CN.md)。
+
 ## 致谢
 
 AutoRun：

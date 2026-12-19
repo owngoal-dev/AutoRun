@@ -40,6 +40,10 @@ AutoRun Lite is a free edition of AutoRun for devices without TrollStore.
 | Restart Device and Restart Userspace | ✓ | – |
 | Manage Hotspot Helper | ✓ | – |
 
+## Privacy
+
+See the [Privacy Policy](PRIVACY.md).
+
 ## Credits
 
 AutoRun:
