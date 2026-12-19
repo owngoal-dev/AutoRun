@@ -31,7 +31,6 @@
 - iOS 16.4 至 27.x
 - 需要用你自己的开发者证书签名，描述文件中须包含有效的 App Group。
 - 自启动：iOS 16、17、18 支持小组件；iOS 26、27 另外支持 VoIP。
-- 沙盒访问参考了 [worse_query](https://github.com/forcequitOS/worse_query) 与 [hotd0g](https://github.com/lostfnm/hotd0g)。
 
 ## 致谢
 
@@ -45,7 +44,4 @@ AutoRun Lite：
 - [hotd0g](https://github.com/lostfnm/hotd0g)，作者 lost（[@lostfnm](https://github.com/lostfnm)）：沙盒访问技术
 - [worse_query](https://github.com/forcequitOS/worse_query)，作者 Taj（[@forcequitOS](https://github.com/forcequitOS)）：沙盒访问技术
 - [Facet](https://github.com/huami1314/Facet)，作者 huami（[@huami1314](https://github.com/huami1314)）：沙盒访问参考
-
-两者共用：
-
 - [SDWebImage](https://github.com/SDWebImage/SDWebImage)，作者 SDWebImage 团队：App Store 图标（MIT）
