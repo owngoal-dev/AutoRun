@@ -31,4 +31,4 @@
 - iOS 16.4 至 27.x
 - 需要用你自己的开发者证书签名，描述文件中须包含有效的 App Group。
 - 自启动：iOS 16、17、18 支持小组件；iOS 26、27 另外支持 VoIP。
-- 沙盒访问参考了 worse_query 与 [hotd0g](https://github.com/lostfnm/hotd0g)。
+- 沙盒访问参考了 [worse_query](https://github.com/forcequitOS/worse_query) 与 [hotd0g](https://github.com/lostfnm/hotd0g)。
