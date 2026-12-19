@@ -40,8 +40,6 @@ AutoRun Lite is a free edition of AutoRun for devices without TrollStore.
 | Restart Device and Restart Userspace | ✓ | – |
 | Manage Hotspot Helper | ✓ | – |
 
-hotd0g, worse_query and Facet are licensed under GPLv3. AutoRun Lite doesn’t use their code: it reimplements their techniques in a clean-room rewrite, so it isn’t open source.
-
 ## Privacy
 
 See the [Privacy Policy](PRIVACY.md).
@@ -59,3 +57,5 @@ AutoRun Lite:
 - [worse_query](https://github.com/forcequitOS/worse_query) by Taj ([@forcequitOS](https://github.com/forcequitOS)): sandbox access technique
 - [Facet](https://github.com/huami1314/Facet) by huami ([@huami1314](https://github.com/huami1314)): sandbox access reference
 - [SDWebImage](https://github.com/SDWebImage/SDWebImage) by the SDWebImage team: App Store icons (MIT)
+
+hotd0g, worse_query and Facet are licensed under GPLv3. AutoRun Lite doesn’t use their code: it reimplements their techniques in a clean-room rewrite, so it isn’t open source.

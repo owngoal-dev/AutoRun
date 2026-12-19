@@ -40,8 +40,6 @@ AutoRun Lite 是 AutoRun 面向没有巨魔的设备的免费版本。
 | 重启设备、重启用户空间 | ✓ | – |
 | 管理 Hotspot Helper | ✓ | – |
 
-hotd0g、worse_query 和 Facet 均采用 GPLv3 许可证。AutoRun Lite 没有使用它们的代码，而是以 clean room 方式重写实现了相关技术，因此没有开源。
-
 ## 隐私
 
 见[隐私政策](PRIVACY.zh-CN.md)。
@@ -59,3 +57,5 @@ AutoRun Lite：
 - [worse_query](https://github.com/forcequitOS/worse_query)，作者 Taj（[@forcequitOS](https://github.com/forcequitOS)）：沙盒访问技术
 - [Facet](https://github.com/huami1314/Facet)，作者 huami（[@huami1314](https://github.com/huami1314)）：沙盒访问参考
 - [SDWebImage](https://github.com/SDWebImage/SDWebImage)，作者 SDWebImage 团队：App Store 图标（MIT）
+
+hotd0g、worse_query 和 Facet 均采用 GPLv3 许可证。AutoRun Lite 没有使用它们的代码，而是以 clean room 方式重写实现了相关技术，因此没有开源。
