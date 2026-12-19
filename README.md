@@ -23,3 +23,12 @@ Keep your everyday apps ready.
 - **Startup History** and **Troubleshooting**.
 
 If your iPhone has a passcode, unlock it after restarting. AutoRun can’t enter or bypass it.
+
+## AutoRun Lite
+
+For devices without TrollStore.
+
+- iOS 16.4 to 27.x
+- Sign it with your own developer certificate. The provisioning profile must include a valid App Group.
+- Autostart: the widget on iOS 16, 17 and 18; VoIP as well on iOS 26 and 27.
+- Sandbox access is based on worse_query and [hotd0g](https://github.com/lostfnm/hotd0g).

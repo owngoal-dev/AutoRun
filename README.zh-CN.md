@@ -23,3 +23,12 @@
 - **启动记录**与**问题诊断**。
 
 如果 iPhone 设有锁屏密码，重启后请手动解锁。AutoRun 无法输入或绕过锁屏密码。
+
+## AutoRun Lite
+
+适用于没有巨魔的设备。
+
+- iOS 16.4 至 27.x
+- 需要用你自己的开发者证书签名，描述文件中须包含有效的 App Group。
+- 自启动：iOS 16、17、18 支持小组件；iOS 26、27 另外支持 VoIP。
+- 沙盒访问参考了 worse_query 与 [hotd0g](https://github.com/lostfnm/hotd0g)。
